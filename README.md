@@ -1,30 +1,40 @@
 # React Todo Assessment
 
-Thanks for taking the time to do this. We care about *how you think* more than
-how much you finish. Talk through your decisions as you go.
+This is a live, proctored session. An interviewer is watching your screen and
+will join you in the work: ask questions, think out loud, and tell us what you
+are weighing as you go. How you approach the problem matters as much as the
+result.
 
-**Time box:** about 60-90 minutes. You are **not** expected to finish every tier.
-A clean, well-reasoned Tier 2 beats a rushed Tier 3.
+**Time:** 60 minutes of building, then 10-15 minutes of discussion.
+You are **not** expected to finish every tier. A clean, well-reasoned Tier 2 is
+a strong outcome.
 
 ## Ground rules
 
-- Use any docs or resources you normally would. If you use AI tools, be ready
-  to explain every line you keep.
+- Keep your screen shared for the whole session.
+- Use the React docs, MDN, and other reference documentation as you normally would.
+- Do not use AI assistants or paste in code written by someone else.
+  (Your interviewer will tell you if this differs for your session.)
+- Asking the interviewer clarifying questions is encouraged. Treat them like a teammate.
 - You may restructure freely: split components, add hooks, add files.
 - Do not edit `src/api.js`. Treat it as a real backend.
-- Run tests with `npm test` (if your environment supports it). They describe
-  the expected behavior and fail on the starter code.
+
+## Getting started
+
+1. Open the project and wait for the preview to load.
+2. Open the terminal and run `npm test` to see the tests. They describe the
+   expected behavior and fail on the starter code.
+3. Read the tiers below, then tell the interviewer your plan before you start.
 
 ## The mock API (`src/api.js`)
 
 `fetchTodos()`, `addTodo(text)`, `updateTodo(id, changes)`, `deleteTodo(id)`.
 All return promises and take 300-800ms. Any text containing the word `fail`
-makes the call reject, so you can test error handling. Add `?failFirst=1` to the
-preview URL to make the first `fetchTodos()` call fail.
+makes the call reject, so you can test error handling.
 
 A todo looks like: `{ id: string, text: string, completed: boolean }`.
 
-## Tier 1: Fundamentals
+## Tier 1: Fundamentals (about 15 min)
 
 Keep todos in local component state (no API yet).
 
@@ -34,7 +44,7 @@ Keep todos in local component state (no API yet).
 4. Delete a todo (button labelled "Delete").
 5. Show a count like `2 items left` (only incomplete todos).
 
-## Tier 2: Data and filtering
+## Tier 2: Data and filtering (about 25 min)
 
 Now switch to the mock API as the source of truth.
 
@@ -43,9 +53,9 @@ Now switch to the mock API as the source of truth.
 3. Add filters: All / Active / Completed.
 4. Edit a todo's text inline (double-click or an Edit button).
 
-## Tier 3: Advanced (stretch)
+## Tier 3: Advanced (about 20 min, only if time allows)
 
-Pick what interests you most.
+Your interviewer may pick one, or you can choose.
 
 - Optimistic updates: update the UI immediately, roll back if the API fails.
 - Extract the data logic into a custom hook, e.g. `useTodos`.
@@ -53,7 +63,7 @@ Pick what interests you most.
 - Add a debounced search box.
 - Prevent race conditions (e.g. rapid toggles, unmount during fetch).
 
-## Wrap-up discussion
+## Discussion (10-15 min)
 
 Be ready to talk about:
 
